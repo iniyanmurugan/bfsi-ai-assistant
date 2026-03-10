@@ -1,0 +1,21 @@
+Loan eligibility determines whether a customer qualifies for a loan based on financial and personal criteria.
+
+Common factors used by banks to evaluate loan eligibility include:
+
+1. Monthly income
+2. Employment status
+3. Credit score
+4. Existing loans or liabilities
+5. Age of the applicant
+
+Salaried employees usually need to provide:
+- Salary slips
+- Bank statements
+- Employment proof
+
+Self-employed applicants may need to provide:
+- Income tax returns
+- Business financial statements
+- Bank statements
+
+Banks may reject a loan application if the customer's debt-to-income ratio is too high or if the credit score is very low.

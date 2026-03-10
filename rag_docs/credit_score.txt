@@ -1,0 +1,14 @@
+A credit score is a numerical representation of a person's creditworthiness.
+
+Credit scores are calculated based on a customer's credit history, repayment behavior, and financial obligations.
+
+Typical credit score ranges:
+
+300 – 549 : Poor
+550 – 649 : Fair
+650 – 749 : Good
+750 – 900 : Excellent
+
+A higher credit score increases the chances of loan approval and may help customers get lower interest rates.
+
+Late payments, loan defaults, and high credit utilization can negatively affect the credit score.

@@ -1,0 +1,967 @@
+[
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is EMI?",
+      "output": "EMI stands for Equated Monthly Installment. It is the fixed amount a borrower pays every month to repay a loan over a specified tenure."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How is EMI calculated?",
+      "output": "EMI is calculated based on the loan amount, interest rate, and loan tenure using a standard amortization formula."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is a credit score?",
+      "output": "A credit score is a numerical representation of an individual's creditworthiness based on credit history and repayment behavior."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How can I check my loan application status?",
+      "output": "You can check your loan application status through the bank's online banking portal, mobile banking application, or by contacting customer support."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What happens if I miss an EMI payment?",
+      "output": "Missing an EMI payment may result in late payment charges and could negatively impact your credit score."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How do I apply for a personal loan?",
+      "output": "You can apply for a personal loan through the bank’s website, mobile application, or by visiting a branch."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What documents are required for a loan?",
+      "output": "Common documents include identity proof, address proof, income proof, and bank statements."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How can I pay my EMI?",
+      "output": "EMI payments can be made through auto debit, internet banking, UPI, or by visiting the bank branch."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is an interest rate?",
+      "output": "An interest rate is the percentage charged by the lender for borrowing money."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How do I update my KYC details?",
+      "output": "You can update your KYC details by submitting valid identity and address proof through the bank branch or online portal."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How do I check my transaction history?",
+      "output": "Transaction history can be viewed through the bank’s internet banking portal or mobile banking application."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is loan tenure?",
+      "output": "Loan tenure refers to the duration over which the borrower agrees to repay the loan."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "Can I prepay my loan?",
+      "output": "Yes, many banks allow loan prepayment. However, prepayment terms and charges may vary depending on the loan agreement."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is a fixed interest rate?",
+      "output": "A fixed interest rate remains constant throughout the loan tenure."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is a floating interest rate?",
+      "output": "A floating interest rate can change periodically depending on market conditions."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How do I reset my online banking password?",
+      "output": "You can reset your online banking password using the 'Forgot Password' option on the bank's login page."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How can I activate mobile banking?",
+      "output": "Mobile banking can be activated through the bank’s mobile application by registering with your account details."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How do I block my debit card?",
+      "output": "You can block your debit card through internet banking, the mobile banking app, or by contacting customer support."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How do I report a fraudulent transaction?",
+      "output": "If you notice a fraudulent transaction, please report it immediately through the bank’s helpline or secure banking portal."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How long does a loan approval take?",
+      "output": "Loan approval timelines vary depending on verification processes and documentation provided."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is loan eligibility?",
+      "output": "Loan eligibility is determined based on factors such as income, credit score, employment status, and financial obligations."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How do I increase my credit score?",
+      "output": "Maintaining timely repayments, reducing outstanding debt, and maintaining a healthy credit utilization ratio can help improve your credit score."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is a secured loan?",
+      "output": "A secured loan requires collateral such as property or assets as security against the loan amount."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is an unsecured loan?",
+      "output": "An unsecured loan does not require collateral and is approved based on creditworthiness."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is a loan moratorium?",
+      "output": "A loan moratorium allows borrowers to temporarily pause EMI payments under specific circumstances."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How do I download my bank statement?",
+      "output": "You can download your bank statement through the internet banking portal or mobile banking application."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is net banking?",
+      "output": "Net banking allows customers to perform financial transactions online using the bank’s secure website."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is mobile banking?",
+      "output": "Mobile banking allows customers to access banking services through a smartphone application."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How do I change my registered mobile number?",
+      "output": "You can update your registered mobile number by visiting the bank branch or using online banking services."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How do I update my address with the bank?",
+      "output": "Address updates can be made by submitting valid proof of address through the bank branch or online portal."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How do I close my bank account?",
+      "output": "To close your bank account, please visit the nearest bank branch and submit an account closure request."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How do I open a savings account?",
+      "output": "You can open a savings account by completing the application form online or visiting a bank branch with required documents."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is minimum balance requirement?",
+      "output": "Minimum balance is the amount required to be maintained in your account to avoid penalties."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What happens if I don't maintain minimum balance?",
+      "output": "Failure to maintain the required minimum balance may result in service charges."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How can I transfer money online?",
+      "output": "Funds can be transferred online using internet banking through services such as NEFT, RTGS, or IMPS."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is NEFT?",
+      "output": "NEFT stands for National Electronic Funds Transfer, a system used for electronic fund transfers between banks."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is RTGS?",
+      "output": "RTGS stands for Real Time Gross Settlement, used for high-value real-time fund transfers."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is IMPS?",
+      "output": "IMPS stands for Immediate Payment Service and allows instant money transfers."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is UPI?",
+      "output": "UPI stands for Unified Payments Interface and enables instant bank-to-bank transfers using mobile devices."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How do I link my bank account to UPI?",
+      "output": "You can link your bank account to UPI through a UPI-enabled mobile application."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is loan refinancing?",
+      "output": "Loan refinancing involves replacing an existing loan with a new loan, typically with better interest terms."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is EMI schedule?",
+      "output": "An EMI schedule provides a breakdown of each installment including principal and interest components."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How do I check my EMI schedule?",
+      "output": "Your EMI schedule can be viewed through internet banking or by requesting it from the bank."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is loan foreclosure?",
+      "output": "Loan foreclosure refers to paying off the entire outstanding loan amount before the tenure ends."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is loan foreclosure?",
+      "output": "Loan foreclosure refers to paying the entire outstanding loan amount before the end of the loan tenure as per the bank’s terms and conditions."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "Are there charges for loan foreclosure?",
+      "output": "Some banks may charge foreclosure fees depending on the loan type and terms mentioned in the loan agreement."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is loan disbursement?",
+      "output": "Loan disbursement is the process through which the approved loan amount is released to the borrower’s account."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How long does loan disbursement take?",
+      "output": "Loan disbursement timelines depend on document verification and internal approval processes of the bank."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "Can I change my EMI date?",
+      "output": "Some banks allow customers to change the EMI payment date upon request, subject to approval and applicable policies."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is an overdraft facility?",
+      "output": "An overdraft facility allows customers to withdraw more money than the available balance up to a specified limit."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How does an overdraft work?",
+      "output": "An overdraft allows temporary borrowing from the bank, and interest is charged only on the amount used."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is a processing fee for loans?",
+      "output": "A processing fee is a charge applied by the bank for evaluating and processing a loan application."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "Can processing fees be refunded?",
+      "output": "Processing fees are generally non-refundable unless specified otherwise in the bank’s policy."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is loan restructuring?",
+      "output": "Loan restructuring involves modifying the terms of an existing loan to help borrowers manage repayments more effectively."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is a bank statement?",
+      "output": "A bank statement is a document that summarizes all transactions in a customer's account during a specific period."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How often are bank statements generated?",
+      "output": "Bank statements are typically generated monthly, but customers can also download them on demand through online banking."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is KYC in banking?",
+      "output": "KYC stands for Know Your Customer and is a process used by banks to verify the identity of their customers."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "Why is KYC important?",
+      "output": "KYC helps banks prevent fraud, money laundering, and unauthorized financial activities."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How do I complete KYC verification?",
+      "output": "KYC verification can be completed by submitting valid identity and address proof either online or at the bank branch."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is a debit card?",
+      "output": "A debit card allows customers to access funds directly from their bank account for purchases or ATM withdrawals."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is a credit card?",
+      "output": "A credit card allows customers to borrow funds from the bank up to a predefined credit limit for purchases."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How do I apply for a credit card?",
+      "output": "You can apply for a credit card through the bank’s website, mobile app, or by visiting a branch."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is credit card billing cycle?",
+      "output": "A credit card billing cycle is the period during which transactions are recorded before the statement is generated."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What happens if I miss a credit card payment?",
+      "output": "Missing a credit card payment may result in late payment charges and could affect your credit score."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How do I pay my credit card bill?",
+      "output": "Credit card bills can be paid through internet banking, mobile banking, UPI, or automatic debit options."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is a credit limit?",
+      "output": "A credit limit is the maximum amount a customer can spend using a credit card."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "Can my credit limit be increased?",
+      "output": "Credit limit increases may be offered based on repayment history, credit score, and bank policies."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is an ATM withdrawal limit?",
+      "output": "The ATM withdrawal limit is the maximum amount that can be withdrawn using a debit card within a specified time period."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What should I do if my ATM card is lost?",
+      "output": "You should immediately block your ATM card through internet banking, mobile banking, or by contacting the bank's helpline."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How can I request a new debit card?",
+      "output": "A replacement debit card can be requested through internet banking, the mobile banking app, or by visiting a branch."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is two-factor authentication?",
+      "output": "Two-factor authentication is a security process that requires two different methods of verification before granting access."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "Why is two-factor authentication used in banking?",
+      "output": "Two-factor authentication enhances security by adding an extra verification step during transactions or login attempts."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is online fraud in banking?",
+      "output": "Online fraud involves unauthorized access or misuse of banking information to perform fraudulent transactions."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How can I protect my bank account from fraud?",
+      "output": "Customers should avoid sharing sensitive information, regularly monitor transactions, and enable security alerts."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is SMS banking?",
+      "output": "SMS banking allows customers to receive account updates and perform certain banking actions through text messages."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is balance enquiry?",
+      "output": "Balance enquiry is the process of checking the available balance in a bank account."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How can I check my account balance?",
+      "output": "Account balance can be checked through mobile banking, internet banking, ATM services, or SMS banking."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is a recurring deposit?",
+      "output": "A recurring deposit is a savings scheme where customers deposit a fixed amount every month for a specific period."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is a fixed deposit?",
+      "output": "A fixed deposit is a financial instrument where customers deposit funds for a fixed period to earn interest."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "Can I withdraw fixed deposit early?",
+      "output": "Premature withdrawal of fixed deposits may be allowed but could involve reduced interest earnings."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is interest earned on deposits?",
+      "output": "Interest on deposits is the return earned by customers for keeping their funds with the bank."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is internet banking registration?",
+      "output": "Internet banking registration allows customers to access banking services online after verifying account details."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How do I activate internet banking?",
+      "output": "Internet banking can be activated through the bank’s website by completing the registration process."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is customer support helpline?",
+      "output": "The customer support helpline is a dedicated service provided by banks to assist customers with queries and issues."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How can I contact customer support?",
+      "output": "Customers can contact support through phone, email, mobile app chat, or by visiting a branch."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is account verification?",
+      "output": "Account verification is the process of confirming a customer's identity and account information to ensure secure banking operations."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How long does it take to open a bank account?",
+      "output": "Account opening timelines depend on document verification and bank processing procedures."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "Can I open a bank account online?",
+      "output": "Many banks allow customers to open accounts online by completing digital KYC verification and submitting the required documents."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is a joint bank account?",
+      "output": "A joint bank account is an account shared by two or more individuals who can access and manage the funds according to the account terms."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is a nominee in banking?",
+      "output": "A nominee is a person designated by the account holder to receive the account funds in the event of the account holder’s death."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How do I add a nominee to my account?",
+      "output": "A nominee can be added by submitting a nomination form through internet banking or by visiting a bank branch."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "Can I change my nominee later?",
+      "output": "Yes, customers can update or change the nominee by submitting a request through the bank’s official channels."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is account balance freeze?",
+      "output": "An account balance freeze may occur due to regulatory requirements, legal orders, or suspicious activity detection."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How can I remove an account freeze?",
+      "output": "You may need to contact your bank and complete the required verification process to remove an account freeze."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is account dormancy?",
+      "output": "An account may be classified as dormant if there are no transactions for a prolonged period defined by the bank."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How do I reactivate a dormant account?",
+      "output": "Dormant accounts can typically be reactivated by completing identity verification and initiating a transaction."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is cheque clearing?",
+      "output": "Cheque clearing is the process through which a bank verifies and transfers funds from the issuer’s account to the recipient."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How long does cheque clearing take?",
+      "output": "Cheque clearing timelines depend on banking procedures and the clearing system used."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What should I do if my cheque is lost?",
+      "output": "You should immediately inform the bank and request a stop payment instruction for the lost cheque."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is stop payment?",
+      "output": "Stop payment is a request made to the bank to cancel processing of a specific cheque or transaction."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How do I request stop payment?",
+      "output": "Stop payment requests can be submitted through internet banking, mobile banking, or by contacting customer support."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is a demand draft?",
+      "output": "A demand draft is a prepaid financial instrument issued by a bank guaranteeing payment to the beneficiary."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How do I request a demand draft?",
+      "output": "Demand drafts can be requested through a bank branch or through certain online banking services."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is online fund transfer?",
+      "output": "Online fund transfer allows customers to send money electronically from one bank account to another."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What information is needed to transfer funds?",
+      "output": "Fund transfers typically require the beneficiary’s account number, bank name, and IFSC or routing code."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "Can I cancel a fund transfer?",
+      "output": "Some transfers may be cancelled before processing depending on the payment system used."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is beneficiary registration?",
+      "output": "Beneficiary registration is the process of adding a recipient account for future fund transfers."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How do I add a beneficiary?",
+      "output": "A beneficiary can be added through internet banking by providing the recipient's banking details."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "Is there a waiting period after adding a beneficiary?",
+      "output": "Some banks may apply a short waiting period before allowing transactions to newly added beneficiaries."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is transaction authentication?",
+      "output": "Transaction authentication is a security process that verifies the identity of the customer before completing a financial transaction."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is an OTP in banking?",
+      "output": "OTP stands for One-Time Password and is used to verify transactions or login attempts securely."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "Why did I receive an OTP from the bank?",
+      "output": "An OTP is generated to verify a transaction or login request and should only be used by the account holder."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "Should I share my OTP with anyone?",
+      "output": "Customers should never share their OTP with anyone to protect their account from unauthorized access."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is phishing in banking?",
+      "output": "Phishing is a fraudulent attempt to obtain sensitive information such as passwords or banking credentials."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How can I identify phishing messages?",
+      "output": "Phishing messages often request sensitive information or direct users to suspicious links."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What should I do if I receive a phishing message?",
+      "output": "You should avoid clicking suspicious links and report the message to your bank immediately."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is transaction alert service?",
+      "output": "Transaction alerts notify customers about account activity through SMS or email."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How can I enable transaction alerts?",
+      "output": "Transaction alerts can be enabled through internet banking or by contacting customer support."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is balance alert?",
+      "output": "Balance alerts notify customers when their account balance reaches a certain threshold."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is customer grievance support?",
+      "output": "Customer grievance support allows customers to report complaints and request resolution for banking issues."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How can I file a complaint with the bank?",
+      "output": "Complaints can be submitted through the bank’s official website, mobile application, or by contacting customer support."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How long does complaint resolution take?",
+      "output": "Complaint resolution timelines depend on the nature of the issue and internal bank procedures."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is banking customer ID?",
+      "output": "A customer ID is a unique identifier assigned by the bank to manage a customer's accounts and services."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "Where can I find my customer ID?",
+      "output": "Customer ID can usually be found on bank statements, account documents, or within internet banking."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is a service request in banking?",
+      "output": "A service request is a formal request submitted by a customer for banking assistance or account changes."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How do I track my service request?",
+      "output": "Service requests can usually be tracked through internet banking or by contacting customer support."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is banking relationship manager support?",
+      "output": "A relationship manager assists customers with personalized banking services and financial guidance."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is loan repayment?",
+      "output": "Loan repayment refers to the process of paying back the borrowed loan amount along with applicable interest according to the agreed schedule."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How can I check my outstanding loan balance?",
+      "output": "You can check your outstanding loan balance through internet banking, the mobile banking application, or by contacting customer support."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is loan amortization?",
+      "output": "Loan amortization is the process of gradually repaying a loan through scheduled payments that include both principal and interest components."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "Can I change my loan tenure?",
+      "output": "In some cases, banks may allow customers to modify loan tenure depending on the loan agreement and approval from the bank."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is a penalty charge in banking?",
+      "output": "Penalty charges are fees applied when customers fail to comply with certain banking terms such as late payments or insufficient balance."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is auto debit for EMI payments?",
+      "output": "Auto debit is a facility where EMI payments are automatically deducted from your bank account on the scheduled due date."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How do I enable auto debit for EMI?",
+      "output": "Auto debit can usually be enabled through a mandate form or by setting up automatic payments through internet banking."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is a loan account number?",
+      "output": "A loan account number is a unique identifier assigned by the bank to track and manage your loan details."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "Where can I find my loan account number?",
+      "output": "Your loan account number can typically be found in loan documents, account statements, or within your online banking portal."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is customer authentication?",
+      "output": "Customer authentication is the process used by banks to verify the identity of customers before granting access to banking services."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What should I do if my banking password is compromised?",
+      "output": "If you suspect that your banking password has been compromised, please change it immediately and inform the bank’s customer support team."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How do I secure my online banking account?",
+      "output": "Customers can secure their accounts by using strong passwords, enabling two-factor authentication, and avoiding sharing sensitive information."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is a bank service charge?",
+      "output": "A service charge is a fee collected by the bank for providing specific banking services."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How can I check service charges applied to my account?",
+      "output": "Service charges applied to your account can be viewed in your bank statement or transaction history."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "Where can I find more information about bank policies?",
+      "output": "For detailed information about banking policies and services, customers are advised to refer to the bank’s official website or contact customer support."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is a savings account?",
+      "output": "A savings account is a bank account that allows customers to securely deposit money while earning interest on the balance."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is a current account?",
+      "output": "A current account is designed mainly for businesses and individuals who require frequent transactions and higher transaction limits."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is minimum balance requirement?",
+      "output": "The minimum balance requirement is the minimum amount that must be maintained in an account to avoid penalty charges."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What happens if I do not maintain minimum balance?",
+      "output": "If the minimum balance is not maintained, the bank may apply a penalty charge according to its policies."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is net banking?",
+      "output": "Net banking is an online service that allows customers to access banking services such as transfers, payments, and account management through the bank’s website."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is mobile banking?",
+      "output": "Mobile banking allows customers to perform banking transactions and access services using the bank’s mobile application."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How do I register for mobile banking?",
+      "output": "You can register for mobile banking by downloading the bank’s official mobile app and completing the registration process using your account details."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is UPI?",
+      "output": "UPI stands for Unified Payments Interface and enables instant money transfers between bank accounts through mobile devices."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How do I create a UPI ID?",
+      "output": "A UPI ID can be created through a UPI-enabled banking or payment application after linking your bank account."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "Is UPI safe to use?",
+      "output": "UPI transactions are secured through authentication methods such as UPI PIN and are designed to ensure safe digital payments."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is IMPS transfer?",
+      "output": "IMPS stands for Immediate Payment Service and allows instant interbank fund transfers 24/7."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is NEFT transfer?",
+      "output": "NEFT stands for National Electronic Funds Transfer and is used for transferring funds between bank accounts electronically."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is RTGS transfer?",
+      "output": "RTGS stands for Real Time Gross Settlement and is typically used for high-value fund transfers processed in real time."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is cheque bounce?",
+      "output": "Cheque bounce occurs when a cheque cannot be processed due to insufficient funds or other issues."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "Are there charges for cheque bounce?",
+      "output": "Yes, banks may apply cheque bounce charges as per their fee structure and policies."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is account statement request?",
+      "output": "An account statement request allows customers to obtain a detailed record of transactions for a specific period."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How can I download my bank statement?",
+      "output": "Bank statements can be downloaded through internet banking or the bank’s mobile application."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is card PIN?",
+      "output": "A card PIN is a personal identification number used to authenticate debit or credit card transactions."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How do I change my ATM PIN?",
+      "output": "ATM PIN can be changed at an ATM machine or through internet or mobile banking services."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is contactless payment?",
+      "output": "Contactless payment allows customers to make transactions by tapping their card or device near a payment terminal."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "Is contactless payment secure?",
+      "output": "Contactless payments use encryption and transaction limits to ensure secure payments."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is a bank locker?",
+      "output": "A bank locker is a secure storage facility provided by banks for customers to store valuables and important documents."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How can I apply for a bank locker?",
+      "output": "Customers can apply for a bank locker by visiting their bank branch and submitting the required application form."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is locker rent?",
+      "output": "Locker rent is the annual fee charged by banks for providing locker storage services."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is a standing instruction?",
+      "output": "Standing instruction is a facility that allows customers to schedule automatic payments from their account at regular intervals."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How do I set up standing instructions?",
+      "output": "Standing instructions can be set up through internet banking, mobile banking, or by submitting a request at the bank branch."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is a bank IFSC code?",
+      "output": "The IFSC code is a unique identifier used to identify bank branches for electronic fund transfers."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "Where can I find the IFSC code?",
+      "output": "The IFSC code can be found on cheque leaves, bank statements, or on the bank’s official website."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is a SWIFT code?",
+      "output": "A SWIFT code is used to identify banks during international fund transfers."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is international money transfer?",
+      "output": "International money transfer allows customers to send or receive funds across countries through authorized banking channels."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How long does an international transfer take?",
+      "output": "International transfer timelines vary depending on the banking network, destination country, and verification requirements."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is currency exchange service?",
+      "output": "Currency exchange service allows customers to convert one currency into another at the prevailing exchange rate."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is a bank cheque book?",
+      "output": "A cheque book contains multiple cheque leaves that customers can use to make payments from their account."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How can I request a cheque book?",
+      "output": "Cheque books can be requested through internet banking, mobile banking, or by visiting a bank branch."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is cheque truncation system?",
+      "output": "Cheque truncation system is a process that speeds up cheque clearing by electronically transmitting cheque images."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is a bank passbook?",
+      "output": "A bank passbook is a physical record issued by the bank that contains details of transactions in a savings account."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How do I update my passbook?",
+      "output": "Passbooks can be updated at the bank branch or through passbook printing machines where available."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is a financial year in banking?",
+      "output": "A financial year is a 12-month period used by banks and institutions for financial reporting and taxation purposes."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is TDS in banking?",
+      "output": "TDS stands for Tax Deducted at Source and may be applied on interest earned from certain deposits as per tax regulations."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How can I check TDS deducted by the bank?",
+      "output": "TDS details can usually be viewed in your interest certificate or through your annual tax statement."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is a bank interest certificate?",
+      "output": "An interest certificate provides details of the interest earned on deposits during a financial year."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How do I download an interest certificate?",
+      "output": "Interest certificates can generally be downloaded through internet banking or requested from the bank branch."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is digital banking?",
+      "output": "Digital banking refers to banking services delivered through online platforms such as websites, mobile apps, and electronic channels."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is a bank transaction reference number?",
+      "output": "A transaction reference number is a unique identifier generated for each banking transaction."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "Where can I find my transaction reference number?",
+      "output": "Transaction reference numbers are usually available in transaction history, bank statements, or confirmation messages."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is a failed transaction?",
+      "output": "A failed transaction occurs when a payment or transfer cannot be completed due to technical issues or verification failures."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What should I do if a transaction fails but money is debited?",
+      "output": "If a transaction fails but the amount is debited, it is usually reversed automatically within a specified time or you may contact customer support for assistance."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is a bank charge dispute?",
+      "output": "A bank charge dispute occurs when a customer raises a concern about charges applied to their account."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How do I dispute a bank charge?",
+      "output": "Customers can raise a dispute by contacting customer support or submitting a request through the bank’s official channels."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "What is account closure?",
+      "output": "Account closure is the process of permanently closing a bank account after settling any remaining balances or obligations."
+    },
+    {
+      "instruction": "Provide a professional banking customer support response.",
+      "input": "How can I close my bank account?",
+      "output": "You can close your bank account by submitting an account closure request at the bank branch or through authorized banking channels."
+    }
+  ]

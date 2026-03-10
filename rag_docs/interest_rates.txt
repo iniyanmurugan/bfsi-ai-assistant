@@ -1,0 +1,15 @@
+Interest rate is the cost charged by a lender for borrowing money.
+
+Banks typically offer two types of interest rates:
+
+1. Fixed Interest Rate
+The interest rate remains constant throughout the loan tenure.
+
+2. Floating Interest Rate
+The interest rate may change periodically based on market conditions.
+
+Floating interest rates are often linked to benchmark rates set by the central bank.
+
+If the benchmark interest rate increases, the EMI amount may increase. If the benchmark rate decreases, the EMI amount may decrease.
+
+Interest rates vary depending on the type of loan such as personal loan, home loan, or car loan.

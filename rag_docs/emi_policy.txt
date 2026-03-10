@@ -1,0 +1,22 @@
+EMI stands for Equated Monthly Installment. It is the fixed amount a borrower pays every month to repay a loan.
+
+EMI includes both the principal amount and the interest on the loan.
+
+EMI Formula:
+EMI = [P × R × (1+R)^N] / [(1+R)^N – 1]
+
+Where:
+P = Loan amount
+R = Monthly interest rate
+N = Loan tenure in months
+
+Example:
+If a customer takes a loan of 500000 at an annual interest rate of 10% for 5 years, the EMI is calculated using the above formula.
+
+Reasons EMI May Change:
+- Floating interest rate changes
+- Loan restructuring
+- Missed payments or penalties
+
+Late EMI Payment:
+If a borrower misses an EMI payment, the bank may charge a late payment penalty or additional interest.
