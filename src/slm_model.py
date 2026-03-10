@@ -6,7 +6,6 @@ generator = pipeline(
 )
 
 def generate_response(query):
-
     prompt = f"""
 You are a banking expert assistant.
 
@@ -17,12 +16,12 @@ Customer Question: {query}
 Professional Answer:
 """
 
-   result = generator(
-    prompt,
-    max_new_tokens=120,
-    temperature=0.3,
-    do_sample=True
-)
+    result = generator(
+        prompt,
+        max_new_tokens=120,
+        temperature=0.3,
+        do_sample=True
+    )
 
     # Remove prompt from output
     answer = result[0]["generated_text"].replace(prompt, "").strip()
